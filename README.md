@@ -17,7 +17,7 @@
 
 <img align="right" alt="AI Coding" width="360" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif"/>
 
-I’m an **AI/ML Engineer** focused on building production ready intelligent systems using modern machine learning and deep learning techniques.
+I’m **Junior AI/ML Engineer** focused on building production ready intelligent systems using modern machine learning and deep learning techniques.
 
 - 🔭 Developing **end to end AI solutions**
 - 🧠 Expertise in **ML, DL, NLP, CV, and GenAI**
@@ -28,9 +28,8 @@ I’m an **AI/ML Engineer** focused on building production ready intelligent sys
 - 🌐 LinkedIn: [Zafir Abdullah](https://www.linkedin.com/in/zafir-abdullah/)
 
 ## 🎯 Current Focus
-- ⚡ **Real Time AI Surveillance & Vision Systems**
-- 🤖 **Generative AI & Agentic AI**
 - ☁️ **Scalable AI Systems & MLOps**
+- 🤖 **Generative AI & Agentic AI**
 
 ---
 
@@ -66,15 +65,6 @@ I’m an **AI/ML Engineer** focused on building production ready intelligent sys
 <div align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,html,css,angular,bootstrap" height="50"/>
 </div>
-
----
-
-## 📊 GitHub Analytics
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zafir547&theme=react-dark&hide_border=true" alt="activity-graph"/>
-</div>
-
----
 
 ## 🚀 Featured Projects
 
