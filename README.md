@@ -19,7 +19,7 @@
 
 I’m **AI/ML Engineer** focused on building production ready intelligent systems using modern machine learning and deep learning techniques.
 
-- 🔭 Developing **end to end AI solutions**
+- 🔭 Developing **AI-powered solutions**
 - 🧠 Expertise in **ML, DL, NLP, CV, and GenAI**
 - ⚙️ Experience with **real time pipelines & deployment**
 - 🤝 Open for **research & industry collaborations**
