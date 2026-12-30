@@ -23,7 +23,7 @@ I’m a **Python & Backend Developer** and **AI/ML Engineer** focused on buildin
 - 🔭 Developing **AI-powered solutions** & real-time pipelines
 - 🧠 Expertise in **Backend Architecture, ML, DL, NLP, CV, and GenAI**
 - 🤝 Open for **software engineering & industry collaborations**
-- 💬 Ask me about **Python, Django, FastAPI, REST APIs, PostgreSQL, PyTorch, TensorFlow, YOLO, GenAI**
+- 💬 Ask me about **Python, Django, FastAPI, RESTful APIs, PostgreSQL, PyTorch, TensorFlow, YOLO, GenAI**
 - 📫 Email: **zafirabdullah1534@gmail.com**
 - 🌐 LinkedIn: [Zafir Abdullah](https://linkedin.com)
 
