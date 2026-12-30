@@ -17,17 +17,18 @@
 
 <img align="right" alt="AI Coding" width="360" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif"/>
 
-I’m **AI/ML Engineer** focused on building production ready intelligent systems using modern machine learning and deep learning techniques.
+I’m a **Python & Backend Developer** and **AI/ML Engineer** focused on building scalable backend APIs, web applications, and production-ready intelligent systems.
 
-- 🔭 Developing **AI-powered solutions**
-- 🧠 Expertise in **ML, DL, NLP, CV, and GenAI**
-- ⚙️ Experience with **real time pipelines & deployment**
-- 🤝 Open for **research & industry collaborations**
-- 💬 Ask me about **Python, Keras, PyTorch, TensorFlow, YOLO, NLP, CV, GenAI**
+- ⚙️ Building scalable RESTful APIs with **Django**, **FastAPI**, and **PostgreSQL**
+- 🔭 Developing **AI-powered solutions** & real-time pipelines
+- 🧠 Expertise in **Backend Architecture, ML, DL, NLP, CV, and GenAI**
+- 🤝 Open for **software engineering & industry collaborations**
+- 💬 Ask me about **Python, Django, FastAPI, REST APIs, PostgreSQL, PyTorch, TensorFlow, YOLO, GenAI**
 - 📫 Email: **zafirabdullah1534@gmail.com**
-- 🌐 LinkedIn: [Zafir Abdullah](https://www.linkedin.com/in/zafir-abdullah/)
+- 🌐 LinkedIn: [Zafir Abdullah](https://linkedin.com)
 
 ## 🎯 Current Focus
+- 🚀 **Scalable Backend APIs & System Architecture (Django / FastAPI)**
 - ☁️ **Scalable AI Systems & MLOps**
 - 🤖 **Generative AI & Agentic AI**
 
